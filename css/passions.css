@@ -1,0 +1,170 @@
+/* page passions */
+
+.passions-page {
+    width: 90%;
+    max-width: 1150px;
+    margin: 40px auto;
+}
+
+.passion-section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 1px solid #e5e0f5;
+    border-radius: 15px;
+}
+
+/* titres */
+.passion-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.passion-heading h2 {
+    color: #302477;
+    font-size: 24px;
+    margin: 0;
+}
+
+.passion-numero {
+    background: #392cac;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* texte */
+.passion-texte {
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.passion-texte strong {
+    color: #392cac;
+}
+
+/* fitness */
+.fitness-contenu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.fitness-texte,
+.fitness-video {
+    width: 50%;
+}
+
+.fitness-video iframe {
+    width: 100%;
+    height: 280px;
+    border: none;
+    border-radius: 8px;
+}
+
+.media-caption {
+    color: #666;
+    font-size: 14px;
+    font-style: italic;
+    text-align: center;
+    margin-top: 8px;
+}
+
+/* photos */
+.passion-galerie {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.passion-galerie img {
+    height: 240px;
+    object-fit: contain;
+    background: #faf6f0;
+    border: 1px solid #eee5dc;
+    border-radius: 8px;
+}
+
+.deux-photos img {
+    width: 45%;
+}
+
+.trois-photos img {
+    width: 31%;
+}
+
+/* coach */
+.coach {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.coach-galerie {
+    width: 60%;
+    margin-top: 0;
+}
+
+.coach-galerie img {
+    width: 48%;
+    height: 220px;
+}
+
+.coach-info {
+    width: 40%;
+}
+
+.coach-info h3 {
+    color: #392cac;
+    margin-bottom: 10px;
+}
+
+.coach-info a {
+    color: #392cac;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.coach-info a:hover {
+    text-decoration: underline;
+}
+
+/* telephone */
+@media (max-width: 768px) {
+    .passions-page {
+        width: 92%;
+    }
+
+    .passion-section {
+        padding: 20px;
+    }
+
+    .passion-heading h2 {
+        font-size: 20px;
+    }
+
+    .fitness-contenu,
+    .coach {
+        flex-direction: column;
+    }
+
+    .fitness-texte,
+    .fitness-video,
+    .coach-galerie,
+    .coach-info,
+    .deux-photos img,
+    .trois-photos img {
+        width: 100%;
+    }
+
+    .coach-galerie img {
+        width: 48%;
+        height: 180px;
+    }
+}

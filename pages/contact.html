@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact - Eya Fersi</title>
+
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/contact.css">
+</head>
+
+<body>
+
+  
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+            <div class="container">
+
+                <a class="navbar-brand fw-bold" href="../index.html">Eya Fersi </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarPortfolio"
+                    aria-controls="navbarPortfolio"
+                    aria-expanded="false"
+                    aria-label="Afficher le menu">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarPortfolio">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">Accueil</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="parcours.html">Parcours</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="competences.html">Compétences</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="stages.html">Stages et Projets</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="evenementsetformations.html">Événements</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="matieres.html">Matières</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="passions.html">Passions</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="quiz.html">Quiz</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contact.html">Contact</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link " href="temoignage.html">Témoignage</a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+   
+    <main class="contact-page">
+
+        <section class="page-intro">
+            <h1>Contactez-moi</h1>
+
+            <p>
+                Vous avez une question, une proposition ou souhaitez
+                simplement échanger avec moi?
+                N'hésitez pas à m'envoyer un message.
+            </p>
+        </section>
+
+        <!-- FORMULAIRE -->
+        <section class="contact-formulaire">
+
+            <h2>Envoyez-moi un message</h2>
+
+            <form action="https://formsubmit.co/ayoutafersi@gmail.com"
+                  method="POST">
+
+                <div class="champ">
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" name="name"
+                           placeholder="Entrez votre nom"
+                           required>
+                </div>
+
+                <div class="champ">
+                    <label for="email">Adresse e-mail</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="exemple@email.com"
+                           required>
+                </div>
+
+                <div class="champ">
+                    <label for="sujet">Sujet</label>
+                    <input type="text" id="sujet" name="_subject"
+                           placeholder="Sujet de votre message"
+                           required>
+                </div>
+
+                <div class="champ">
+                    <label for="message">Votre message</label>
+                    <textarea id="message" name="message"
+                              rows="6"
+                              placeholder="Écrivez votre message ici..."
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="btn-contact">
+                    Envoyer le message
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- PIED DE PAGE -->
+    <footer>
+        <p>© <span id="annee"></span>  Eya Fersi -
+            Portfolio académique
+        </p></p>
+    </footer>
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

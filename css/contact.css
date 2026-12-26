@@ -1,0 +1,80 @@
+.contact-page {
+    width: 85%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+
+/* Le formulaire */
+
+.contact-formulaire {
+    background: white;
+    border: 1px solid #eee5dc;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.contact-formulaire h2 {
+    color: #392cac;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+
+/* Les champs */
+
+.champ {
+    margin-bottom: 18px;
+}
+
+.champ label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.champ input,
+.champ textarea {
+    width: 100%;
+    border: 1px solid #d8d2ee;
+    border-radius: 8px;
+    padding: 11px;
+    font-family: inherit;
+}
+
+.champ textarea {
+    resize: vertical;
+}
+
+
+/* Le bouton */
+
+.btn-contact {
+    background: #392cac;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    cursor: pointer;
+}
+
+.btn-contact:hover {
+    background: #281e80;
+}
+
+
+/* Pour le téléphone */
+
+@media screen and (max-width: 768px) {
+    .contact-page {
+        width: 92%;
+    }
+
+    .contact-formulaire {
+        padding: 20px;
+    }
+
+    .btn-contact {
+        width: 100%;
+    }
+}

@@ -1,0 +1,137 @@
+.competences-page {
+    width: 85%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+/* BOUTONS DE FILTRE */
+
+.filtres-competences {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filtre {
+    background-color: white;
+    color: #392cac;
+    border: 1px solid #392cac;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.filtre:hover {
+    background-color: #eee8fb;
+}
+
+.filtre.actif {
+    background-color: #392cac;
+    color: white;
+}
+
+/* TITRES */
+
+.competences-section,
+.competences-humaines,
+.langues-section {
+    margin-top: 45px;
+}
+
+.competences-section h2,
+.competences-humaines h2,
+.langues-section h2 {
+    color: #302477;
+    margin-bottom: 20px;
+}
+
+/* CADRES */
+
+.competences-grille,
+.humaines-contenu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.competences-section .etape,
+.humaine {
+    width: 48%;
+    background-color: white;
+    border: 1px solid #eee5dc;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.competences-section .etape h3,
+.humaine h3 {
+    color: #392cac;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.humaine p {
+    color: #555;
+    line-height: 1.7;
+}
+
+/* COMPETENCES */
+
+.competence {
+    display: inline-block;
+    color: #392cac;
+    border: 1px solid #d8d2ee;
+    border-radius: 6px;
+    padding: 7px 14px;
+    margin: 4px;
+}
+
+/* LANGUES */
+
+.langues-section {
+    margin-bottom: 40px;
+}
+
+.table-langues {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.table-langues th,
+.table-langues td {
+    border: 1px solid #eee5dc;
+    padding: 12px;
+    text-align: left;
+}
+
+.table-langues th {
+    background-color: #eee8fb;
+    color: #302477;
+}
+
+/* TELEPHONE */
+
+@media screen and (max-width: 768px) {
+    .competences-page {
+        width: 92%;
+    }
+
+    .competences-section .etape,
+    .humaine {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .filtre {
+        padding: 9px 15px;
+        font-size: 14px;
+    }
+
+    .table-langues th,
+    .table-langues td {
+        padding: 10px;
+    }
+}

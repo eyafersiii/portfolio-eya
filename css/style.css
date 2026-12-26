@@ -1,0 +1,138 @@
+/* Style général */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #faf6f0;
+    color: #3a3a3a;
+    line-height: 1.7;
+}
+
+main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: Georgia, serif;
+    color: #302477;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+
+/* Navigation */
+
+header {
+    background: white;
+    border-bottom: 1px solid #eee5dc;
+}
+
+.navbar {
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    color: #392cac !important;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #3a3a3a !important;
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #392cac !important;
+    text-decoration: underline;
+}
+
+.navbar-toggler {
+    border: 1px solid #392cac;
+}
+
+
+/* Bloc d'introduction de chaque page */
+
+.page-intro {
+    background: #302477;
+    border-radius: 8px;
+    padding: 32px;
+    margin-bottom: 32px;
+}
+
+.page-intro h1 {
+    color: white;
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.page-intro p {
+    color: white;
+    font-size: 17px;
+    max-width: 650px;
+    margin-bottom: 0;
+}
+
+.page-intro .progression {
+    margin-top: 16px;
+}
+
+
+/* Bouton principal */
+
+.bouton {
+    display: inline-block;
+    background: #392cac;
+    color: white;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.bouton:hover {
+    background: #281e80;
+    color: white;
+}
+
+
+/* Pied de page */
+
+footer {
+    text-align: center;
+    background: white;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin-bottom: 0;
+}
+
+
+/* Pour le téléphone */
+
+@media screen and (max-width: 768px) {
+    .page-intro {
+        padding: 22px;
+    }
+
+    .page-intro h1 {
+        font-size: 30px;
+    }
+}

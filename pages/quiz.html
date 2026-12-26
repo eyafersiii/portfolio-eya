@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz informatique | Eya Fersi</title>
+
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/quiz.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html">Eya Fersi</a>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+                        <li class="nav-item"><a class="nav-link" href="competences.html">Compétences</a></li>
+                        <li class="nav-item"><a class="nav-link" href="stages.html">Stages et Projets</a></li>
+                        <li class="nav-item"><a class="nav-link" href="evenementsetforamtions.html">Événements</a></li>
+                        <li class="nav-item"><a class="nav-link" href="matieres.html">Matières</a></li>
+                        <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="quiz.html">Quiz</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="temoignage.html">Témoignage</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="quiz-page">
+
+        <section class="page-intro">
+            <h1>Un petit quiz avant de partir ?</h1>
+            <p>
+                J'ai préparé 15 questions sur ce que j'étudie : programmation,
+                algorithmique, bases de données et web. Lis bien avant de cocher,
+                certaines ont plusieurs bonnes réponses !
+            </p>
+            <p class="progression">
+                Questions répondues : <strong id="compteur">0</strong> / 15
+            </p>
+        </section>
+
+        <form id="quizForm">
+            <div id="questions"></div>
+
+            <p id="message-erreur" role="alert" hidden></p>
+
+            <div class="quiz-actions">
+                <button type="submit" class="btn-corriger">Voir mon score</button>
+                <button type="button" class="btn-recommencer" id="btnRecommencer">Recommencer</button>
+            </div>
+        </form>
+
+        <section id="resultat" class="resultat" hidden>
+            <h2>Alors, ce score ?</h2>
+            <p id="note"></p>
+            <p id="message-resultat"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Eya Fersi -
+            Portfolio académique
+        </p>
+    </footer>
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/quiz.js"></script>
+</body>
+</html>

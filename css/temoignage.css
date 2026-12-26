@@ -1,0 +1,76 @@
+main.temoignage-page {
+    width: 85%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0;
+}
+
+
+/* Le cadre principal */
+
+.temoignage-bloc {
+    background: white;
+    border: 1px solid #eee5dc;
+    border-radius: 8px;
+    padding: 28px;
+}
+
+
+/* Le logo dans l'introduction */
+
+.logo-iit {
+    display: block;
+    float: right;
+    width: 150px;
+    height: 90px;
+    object-fit: contain;
+    background: white;
+    border-radius: 8px;
+    padding: 8px;
+    margin-bottom: 18px;
+}
+
+
+/* Mon témoignage */
+
+.temoignage-texte {
+    border-left: 3px solid #392cac;
+    padding-left: 20px;
+    margin-bottom: 30px;
+}
+
+
+/* Les photos */
+
+.temoignage-galerie {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.temoignage-galerie img {
+    width: 48%;
+    height: 250px;
+    object-fit: contain;
+    background: #faf6f0;
+    border: 1px solid #eee5dc;
+    border-radius: 8px;
+}
+
+
+/* Pour le téléphone */
+
+@media screen and (max-width: 768px) {
+    main.temoignage-page {
+        width: 92%;
+    }
+
+    .temoignage-bloc {
+        padding: 20px;
+    }
+
+    .temoignage-galerie img {
+        width: 100%;
+    }
+}

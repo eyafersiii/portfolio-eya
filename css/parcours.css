@@ -1,0 +1,102 @@
+.parcours-page {
+    width: 85%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+
+/* CADRES DU PARCOURS */
+
+.parcours-section {
+    margin-top: 30px;
+}
+
+.etape {
+    background-color: white;
+    border: 1px solid #eee5dc;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.etape h3 {
+    color: #392cac;
+    margin-bottom: 15px;
+}
+
+.etape h4 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.etablissement {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.etablissement a {
+    color: #392cac;
+}
+
+.mention {
+    color: #392cac;
+    font-weight: bold;
+}
+
+.etape ul {
+    padding-left: 25px;
+}
+
+.etape li {
+    margin-bottom: 10px;
+}
+
+/* TEXTE ET PHOTO DE LA LICENCE */
+
+.licence-contenu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.licence-texte {
+    width: 70%;
+}
+
+.licence-photo {
+    width: 30%;
+    text-align: center;
+}
+
+.diplome {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+/* TELEPHONE */
+
+@media screen and (max-width: 768px) {
+    .parcours-page {
+        width: 92%;
+    }
+
+    .licence-contenu {
+        display: block;
+    }
+
+    .licence-texte,
+    .licence-photo {
+        width: 100%;
+    }
+
+    .licence-photo {
+        margin-top: 20px;
+    }
+
+    .etape {
+        padding: 20px;
+    }
+}

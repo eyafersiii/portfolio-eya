@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Mes compétences - Eya</title>
+
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/competences.css">
+</head>
+
+<body>
+
+    <!-- Barre de navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">Eya Fersi</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="competences.html">Compétences</a></li>
+                    <li class="nav-item"><a class="nav-link" href="stages.html">Stages et Projets</a></li>
+                    <li class="nav-item"><a class="nav-link" href="evenementsetforamtions.html">Événements</a></li>
+                    <li class="nav-item"><a class="nav-link" href="matieres.html">Matières</a></li>
+                    <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="temoignage.html">Témoignage</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenu principal -->
+    <main class="competences-page">
+
+        <section class="page-intro">
+            <h1>Mes compétences</h1>
+
+            <p>
+                Au fil de mon parcours universitaire et de mes projets,
+                j'ai développé différentes compétences techniques et humaines.
+                Je continue à les enrichir à travers mes apprentissages et mes expériences.
+            </p>
+        </section>
+
+        <!-- Boutons de filtre -->
+        <div class="filtres-competences">
+            <button class="filtre actif" data-filtre="tous">Tout</button>
+            <button class="filtre" data-filtre="prog">Programmation</button>
+            <button class="filtre" data-filtre="web">Développement web</button>
+            <button class="filtre" data-filtre="data">Data et Big Data</button>
+            <button class="filtre" data-filtre="outils">Outils</button>
+            <button class="filtre" data-filtre="methodes">Méthodes</button>
+        </div>
+
+        <!-- Compétences techniques -->
+        <section class="competences-section">
+
+            <h2>Compétences techniques</h2>
+
+            <div class="competences-grille">
+
+                <div class="etape categorie" data-categorie="prog">
+                    <h3>Langages de programmation</h3>
+                    <span class="competence">Python</span>
+                    <span class="competence">Java</span>
+                    <span class="competence">C</span>
+                    <span class="competence">JavaScript</span>
+                </div>
+
+                <div class="etape categorie" data-categorie="data">
+                    <h3>Langages de requête et bases de données</h3>
+                    <span class="competence">SQL</span>
+                    <span class="competence">PL/SQL</span>
+                </div>
+
+                <div class="etape categorie" data-categorie="web">
+                    <h3>Langages web et formats de données</h3>
+                    <span class="competence">HTML</span>
+                    <span class="competence">CSS</span>
+                    <span class="competence">XML</span>
+                    <span class="competence">JSON</span>
+                </div>
+
+                <div class="etape categorie" data-categorie="web">
+                    <h3>Frameworks et bibliothèques</h3>
+                    <span class="competence">Angular</span>
+                    <span class="competence">Bootstrap</span>
+                    <span class="competence">jQuery</span>
+                    <span class="competence">Spring Boot</span>
+                    <span class="competence">Spring MVC</span>
+                    <span class="competence">Laravel</span>
+                    <span class="competence">FastAPI</span>
+                    <span class="competence">.NET</span>
+                    <span class="competence">ASP.NET Core</span>
+                </div>
+
+                <div class="etape categorie" data-categorie="web">
+                    <h3>API et sécurité</h3>
+                    <span class="competence">API REST</span>
+                    <span class="competence">Keycloak</span>
+                    <span class="competence">JSON Web Token (JWT)</span>
+                </div>
+
+                <div class="etape categorie" data-categorie="data">
+                    <h3>Systèmes de gestion de bases de données</h3>
+                    <span class="competence">MySQL</span>
+                    <span class="competence">Oracle Database</span>
+                    <span class="competence">MongoDB</span>
+                    <span class="competence">Microsoft SQL Server</span>
+                    <span class="competence">PostgreSQL</span>
+                    <span class="competence">Firebase</span>
+                </div>
+
+                <div class="etape categorie" data-categorie="data">
+                    <h3>Data Science et Big Data</h3>
+                    <span class="competence">Pandas</span>
+                    <span class="competence">Matplotlib</span>
+                    <span class="competence">OpenCV</span>
+                    <span class="competence">Hadoop</span>
+                    <span class="competence">Apache Hive</span>
+                    <span class="competence">ETL</span>
+                    <span class="competence">Data Warehouse</span>
+                    <span class="competence">OLAP</span>
+                </div>
+
+                <div class="etape categorie" data-categorie="outils">
+                    <h3>Environnements de développement</h3>
+                    <span class="competence">Visual Studio Code</span>
+                    <span class="competence">Spyder</span>
+                    <span class="competence">Android Studio</span>
+                    <span class="competence">Eclipse</span>
+                    <span class="competence">Visual Studio</span>
+                    <span class="competence">Google Colab</span>
+                    <span class="competence">Anaconda</span>
+                </div>
+
+                <div class="etape categorie" data-categorie="outils">
+                    <h3>Gestion de versions et collaboration</h3>
+                    <span class="competence">Git</span>
+                    <span class="competence">GitHub</span>
+                    <span class="competence">GitLab</span>
+                </div>
+
+                <div class="etape categorie" data-categorie="outils">
+                    <h3>Développement, tests et déploiement</h3>
+                    <span class="competence">Docker Desktop</span>
+                    <span class="competence">Maven</span>
+                    <span class="competence">Postman</span>
+                    <span class="competence">Kubernetes</span>
+                </div>
+
+                <div class="etape categorie" data-categorie="outils">
+                    <h3>Conception et modélisation</h3>
+                    <span class="competence">StarUML</span>
+                    <span class="competence">draw.io</span>
+                    <span class="competence">Figma</span>
+                    <span class="competence">UML</span>
+                </div>
+
+                <div class="etape categorie" data-categorie="outils">
+                    <h3>Outils de gestion et d'analyse de données</h3>
+                    <span class="competence">MySQL Workbench</span>
+                    <span class="competence">Power BI Desktop</span>
+                    <span class="competence">MongoDB Compass</span>
+                    <span class="competence">SQL Server Management Studio (SSMS)</span>
+                    <span class="competence">Talend Open Studio</span>
+                </div>
+
+                <div class="etape categorie" data-categorie="methodes">
+                    <h3>Méthodes et organisation du travail</h3>
+                    <span class="competence">Agile</span>
+                    <span class="competence">Scrum</span>
+                    <span class="competence">Cycle en V</span>
+                    <span class="competence">Gestion de versions</span>
+                    <span class="competence">Travail en équipe</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Compétences humaines -->
+        <section class="competences-humaines">
+
+            <h2>Compétences humaines</h2>
+
+            <div class="humaines-contenu">
+
+                <div class="humaine">
+                    <h3>Créativité</h3>
+                    <p>
+                        Capacité à imaginer de nouvelles idées, explorer différentes
+                        possibilités et proposer des solutions originales.
+                    </p>
+                </div>
+
+                <div class="humaine">
+                    <h3>Esprit d'équipe</h3>
+                    <p>
+                        Aptitude à travailler en groupe, partager des idées et
+                        collaborer avec les autres pour atteindre un objectif commun.
+                    </p>
+                </div>
+
+                <div class="humaine">
+                    <h3>Sérieux et responsabilité</h3>
+                    <p>
+                        Capacité à prendre mes engagements au sérieux et à réaliser
+                        les tâches confiées avec attention.
+                    </p>
+                </div>
+
+                <div class="humaine">
+                    <h3>Communication</h3>
+                    <p>
+                        Capacité à échanger, écouter et partager des informations
+                        de manière claire.
+                    </p>
+                </div>
+
+                <div class="humaine">
+                    <h3>Curiosité et apprentissage</h3>
+                    <p>
+                        Envie de découvrir de nouvelles technologies et de développer
+                        continuellement mes connaissances.
+                    </p>
+                </div>
+
+                <div class="humaine">
+                    <h3>Adaptabilité</h3>
+                    <p>
+                        Capacité à m'adapter aux nouvelles situations, aux changements
+                        et aux différentes méthodes de travail.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Langues parlées -->
+        <section class="langues-section">
+
+            <h2>Langues parlées</h2>
+
+            <table class="table-langues">
+                <thead>
+                    <tr>
+                        <th>Langue</th>
+                        <th>Niveau</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Arabe</td>
+                        <td>Langue maternelle</td>
+                    </tr>
+
+                    <tr>
+                        <td>Français</td>
+                        <td>Bien</td>
+                    </tr>
+
+                    <tr>
+                        <td>Anglais</td>
+                        <td>Bien</td>
+                    </tr>
+                    <tr>
+                        <td>Allmend</td>
+                        <td>Notion</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="pied-page">
+        <p>© <span id="annee"></span> Eya Fersi -
+            Portfolio académique
+        </p></p>
+    </footer>
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/script.js"></script>
+
+</body>
+</html>

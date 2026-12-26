@@ -1,0 +1,108 @@
+.matieres-page {
+    width: 85%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+
+/* Les deux formations */
+
+.formation-matieres {
+    background: white;
+    border: 1px solid #eee5dc;
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 35px;
+}
+
+.formation-titre {
+    text-align: center;
+    border-bottom: 2px solid #eee8fb;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+.formation-titre span {
+    color: #7564bd;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.formation-titre h2 {
+    font-size: 25px;
+    margin: 5px 0;
+}
+
+.formation-titre p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+
+/* Les années */
+
+.annee-matieres {
+    margin-bottom: 30px;
+}
+
+.annee-matieres h3 {
+    color: #392cac;
+    font-size: 20px;
+    border-left: 4px solid #392cac;
+    padding-left: 12px;
+    margin-bottom: 18px;
+}
+
+
+/* Les semestres */
+
+.semestres-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.semestre-card {
+    width: 48%;
+    background: #faf8fd;
+    border: 1px solid #e5e0f5;
+    border-radius: 8px;
+}
+
+.semestre-card h4 {
+    background: #eee8fb;
+    font-size: 18px;
+    text-align: center;
+    padding: 12px;
+}
+
+.semestre-card ul {
+    list-style: none;
+    padding: 5px 18px 12px;
+}
+
+.semestre-card li {
+    border-bottom: 1px solid #e5e0f5;
+    padding: 9px 0;
+}
+
+.semestre-card li:last-child {
+    border-bottom: none;
+}
+
+
+/* Pour le téléphone */
+
+@media screen and (max-width: 768px) {
+    .matieres-page {
+        width: 92%;
+    }
+
+    .formation-matieres {
+        padding: 18px;
+    }
+
+    .semestre-card {
+        width: 100%;
+    }
+}
